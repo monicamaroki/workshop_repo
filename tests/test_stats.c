@@ -50,6 +50,9 @@ void test_calculate_mean(void) {
     //       int d[] = {42};
     //       The expected mean is 42.0.
     //       Use check_float() with an appropriate tolerance.
+
+    int d[] = {42};
+    check_float("mean of {42}", 42.0f, calculate_mean(d, 1), 0.01f);
 }
 
 // ---------------------------------------------------------------------------
@@ -89,6 +92,9 @@ void test_count_duplicates(void) {
     //       int d[] = {99};
     //       A single element cannot have any duplicates — expected result is 0.
     //       Use check_int() to verify this.
+
+    int d[] = {99};
+    check_int("single element {99}", 0, count_duplicates(d, 1));
 }
 
 // ---------------------------------------------------------------------------
