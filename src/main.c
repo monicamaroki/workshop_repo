@@ -3,6 +3,7 @@
 #include <time.h>
 
 #include "stats.h"
+#include "stats.h"
 
 #define BENCH_SIZE 200000
 
